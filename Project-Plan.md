@@ -20,8 +20,9 @@
 | ID | Milestone | Due date | Status |
 |---|---|---|---|
 | M1 | Introduction & Problem Statement | 26.10.2026 | Done |
-| M2 | Literature & Technology Review | 09.11.2026 | Done |
-| M3 | Product Vision & Scope (requirements) | 30.11.2026 | Done |
-| M4 | System Architecture & Design | 20.12.2026 | In progress |
-| M5 | Proof-of-Concept Demo & CENG407 Presentation | 27.12.2026 | In progress |
-| M6 | CENG408 Final Product, Report & Presentation | June 2027 (tentative) | Planned |
+| M2 | Literature & Technology Review | 15.11.2026 | Done |
+| M3 | Product Vision & Scope | 29.11.2026 | Done |
+| M4 | Project Plan + System Architecture & Design Decisions | 13.12.2026 | In progress |
+| M5 | Project Report Appendix + Final Report Submission | 25.12.2026 | Planned |
+| M6 | Presentation (Proof-of-Concept Demo) | 28.12.2026 | Planned |
+| M7 | CENG408 Final Product, Report & Presentation | June 2027 (tentative) | Planned |
