@@ -56,3 +56,43 @@
 | WP4.7 | 4.2.4 Analytics, reporting & content management subsystem | #10 | 30.11.2026 | 13.12.2026 | @ilginakin | Subsystem design |
 | WP4.8 | 4.3 Preliminary ER diagram, core entities & relationships | #10 | 30.11.2026 | 13.12.2026 | @sevvalakkaya | ER diagram, entity descriptions |
 | WP4.9 | Project Plan wiki page | – | 07.12.2026 | 13.12.2026 | TBD | Project Plan wiki page |
+
+## Gantt Chart
+
+```mermaid
+gantt
+    title Project Plan (CENG407 and CENG408)
+    dateFormat YYYY-MM-DD
+    axisFormat %d %b
+
+    section WP1 Introduction
+    Introduction & Problem Statement (All)           :done, wp1, 2026-10-19, 2026-10-26
+    M1 Introduction                                  :milestone, done, m1, 2026-10-26, 0d
+
+    section WP2 Literature & Technology
+    Literature review (Berfin, Ilgin, Sevval)        :done, wp21, 2026-10-26, 2026-11-14
+    Existing technologies (Fatmanur, Gulsen)         :done, wp22, 2026-10-26, 2026-11-14
+    Report integration (All)                         :done, wp23, 2026-11-09, 2026-11-15
+    M2 Literature Review                             :milestone, done, m2, 2026-11-15, 0d
+
+    section WP3 Product Vision & Scope
+    Scope and boundaries (All)                       :done, wp31, 2026-11-09, 2026-11-27
+    Features and functional requirements (All)       :done, wp32, 2026-11-09, 2026-11-28
+    User stories and expert feedback (All)           :done, wp33, 2026-11-09, 2026-11-27
+    Area-based stories and requirements (All)        :done, wp34, 2026-11-21, 2026-11-28
+    M3 Product Vision & Scope                        :milestone, done, m3, 2026-11-29, 0d
+
+    section WP4 Architecture & Design
+    General architecture (Fatmanur)                  :active, wp41, 2026-11-30, 2026-12-13
+    Structure chart (Sevval)                         :active, wp42, 2026-11-30, 2026-12-13
+    Traceability (Berfin, Fatmanur, Gulsen, Ilgin)   :active, wp43, 2026-11-30, 2026-12-13
+    Oral reading subsystem (Berfin)                  :active, wp44, 2026-11-30, 2026-12-13
+    Games subsystem (Fatmanur)                       :active, wp45, 2026-11-30, 2026-12-13
+    Daily practice subsystem (Gulsen)                :active, wp46, 2026-11-30, 2026-12-13
+    Analytics and content subsystem (Ilgin)          :active, wp47, 2026-11-30, 2026-12-13
+    ER diagram and entities (Sevval)                 :active, wp48, 2026-11-30, 2026-12-13
+    Project Plan wiki page (TBD)                     :active, wp49, 2026-12-07, 2026-12-13
+    M4 Project Plan and Architecture                 :milestone, m4, 2026-12-13, 0d
+
+```
+
