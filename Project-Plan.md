@@ -1,8 +1,11 @@
 # Project Plan
 
 **Project:** AI-Assisted Interactive Reading and Pronunciation Support for Children with Dyslexia ("...")
+
 **Courses:** CENG407 (Fall 2026) and CENG408 (Spring 2027)
+
 **Method:** Agile, with weekly sprints and a review meeting at the end of each week
+
 **Last updated:** 07.12.2026
 
 ## Team
