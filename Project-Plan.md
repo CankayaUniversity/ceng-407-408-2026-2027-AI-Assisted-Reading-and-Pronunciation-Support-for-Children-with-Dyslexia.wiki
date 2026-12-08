@@ -38,9 +38,13 @@
 |---|---|---|---|---|---|---|
 | **WP1** | **Introduction & Problem Statement** | #1 | 19.10.2026 | 26.10.2026 | All members | Introduction & Problem Statement (M1) |
 | **WP2** | **Literature Review & Technology Stack** | #2 | 26.10.2026 | 15.11.2026 | All members (coordinator: @BerfinTuran) | Literature & Technology Review chapter (M2) |
-| WP2.1 | Literature review & academic background research | #3 | 26.10.2026 | 14.11.2026 | @BerfinTuran, @ilginakin, @sevvalakkaya | Literature Review section |
-| WP2.2 | Existing technologies & available solutions | #4 | 26.10.2026 | 14.11.2026 | @fatmanuryldz, @gulsenttasci | Existing Technologies and Solutions section |
-| WP2.3 | Report integration | #2 | 09.11.2026 | 15.11.2026 | All members | Merged chapter draft |
+| WP2.1 | 2.1 Manifestations of developmental dyslexia and language-specific challenges | #3 | 26.10.2026 | 14.11.2026 | @BerfinTuran | Section 2.1 |
+| WP2.2 | 2.2 Dyslexia intervention methods: traditional and technology-supported approaches | #3 | 26.10.2026 | 14.11.2026 | @ilginakin | Section 2.2 |
+| WP2.3 | 2.3 Multisensory learning approaches and educational support strategies | #3 | 26.10.2026 | 14.11.2026 | @sevvalakkaya | Section 2.3 |
+| WP2.4 | 2.4 Technology review: mobile applications, Turkish MEB resource, AI-based reading platforms | #4 | 26.10.2026 | 14.11.2026 | @fatmanuryldz | Sections 2.4.1–2.4.3 |
+| WP2.5 | 2.4.1.4 GraphoGame and 2.4.3.2 Google Read Along | #4 | 26.10.2026 | 14.11.2026 | @gulsenttasci | Sections 2.4.1.4 and 2.4.3.2 |
+| WP2.6 | 2.4.4 Comparative analysis of existing technologies (table) | #4 | 02.11.2026 | 14.11.2026 | @fatmanuryldz | Comparison table |
+| WP2.7 | References and report integration | #2 | 07.11.2026 | 15.11.2026 | All members | Merged chapter with references |
 | **WP3** | **Product Vision & Scope** | #5 | 09.11.2026 | 29.11.2026 | All members (coordinator: @fatmanuryldz) | Product Vision & Scope chapter (M3) |
 | WP3.1 | Expert consultation with dyslexia special-education institutions | #8 | 16.11.2026 | 21.11.2026 | All members | Expert feedback, meeting notes |
 | WP3.2 | 3.1.1–3.1.3 Problem statement, vision statement, target users and roles | #5 | 21.11.2026 | 29.11.2026 | @gulsenttasci | Sections 3.1.1–3.1.3 |
@@ -63,7 +67,7 @@
 | WP4.6 | 4.2.3 Daily practice & adaptive personalization subsystem | #10 | 30.11.2026 | 13.12.2026 | @gulsenttasci | Subsystem design |
 | WP4.7 | 4.2.4 Analytics, reporting & content management subsystem | #10 | 30.11.2026 | 13.12.2026 | @ilginakin | Subsystem design |
 | WP4.8 | 4.3 Preliminary ER diagram, core entities & relationships | #10 | 30.11.2026 | 13.12.2026 | @sevvalakkaya | ER diagram, entity descriptions |
-| WP4.9 | Project Plan wiki page | – | 07.12.2026 | 13.12.2026 | TBD | Project Plan wiki page |
+| WP4.9 | Project Plan wiki page | – | 07.12.2026 | 13.12.2026 | @sevvalakkaya | Project Plan wiki page |
 
 ## Gantt Chart
 
