@@ -36,7 +36,7 @@
 
 | WP | Work package | Issue | Start | End | Owner(s) | Deliverable |
 |---|---|---|---|---|---|---|
-| **WP1** | **Introduction & Problem Statement** | #1 | 19.10.2026 | 26.10.2026 | All members | Introduction & Problem Statement (M1) |
+| **WP1** | **Introduction & Problem Statement** | #1 | 19.10.2026 | 26.10.2026 | @BerfinTuran, @fatmanuryldz, @sevvalakkaya, @gulsenttasci | Introduction & Problem Statement (M1) |
 | **WP2** | **Literature Review & Technology Stack** | #2 | 26.10.2026 | 15.11.2026 | All members (coordinator: @BerfinTuran) | Literature & Technology Review chapter (M2) |
 | WP2.1 | 2.1 Manifestations of developmental dyslexia and language-specific challenges | #3 | 26.10.2026 | 14.11.2026 | @BerfinTuran | Section 2.1 |
 | WP2.2 | 2.2 Dyslexia intervention methods: traditional and technology-supported approaches | #3 | 26.10.2026 | 14.11.2026 | @ilginakin | Section 2.2 |
