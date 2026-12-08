@@ -71,40 +71,68 @@
 
 ## Gantt Chart
 
+Each section is a team member; work packages owned by all members are in the "Shared" section. Milestones and deadlines are shown at the top.
+
 ```mermaid
 gantt
-    title Project Plan (CENG407 and CENG408)
+    title Okuma Dostum CENG407 Gantt Chart (Fall 2026)
     dateFormat YYYY-MM-DD
     axisFormat %d %b
+    tickInterval 1week
 
-    section WP1 Introduction
-    Introduction & Problem Statement (All)           :done, wp1, 2026-10-19, 2026-10-26
-    M1 Introduction                                  :milestone, done, m1, 2026-10-26, 0d
+    section Milestones
+    M1 Introduction                        :milestone, done, m1, 2026-10-26, 0d
+    M2 Literature Review                   :milestone, done, m2, 2026-11-15, 0d
+    M3 Product Vision & Scope              :milestone, done, m3, 2026-11-29, 0d
+    M4 Architecture + Project Plan         :milestone, m4, 2026-12-13, 0d
+    Final Report Submission                :milestone, m5, 2026-12-25, 0d
+    Presentation (PoC Demo)                :milestone, m6, 2026-12-28, 0d
 
-    section WP2 Literature & Technology
-    Literature review (Berfin, Ilgin, Sevval)        :done, wp21, 2026-10-26, 2026-11-14
-    Existing technologies (Fatmanur, Gulsen)         :done, wp22, 2026-10-26, 2026-11-14
-    Report integration (All)                         :done, wp23, 2026-11-09, 2026-11-15
-    M2 Literature Review                             :milestone, done, m2, 2026-11-15, 0d
+    section Shared (all members)
+    WP2.7 References & integration         :done, s1, 2026-11-07, 2026-11-15
+    WP3.1 Expert consultation              :done, s2, 2026-11-16, 2026-11-21
+    WP3.12 Non-functional requirements     :done, s3, 2026-11-21, 2026-11-28
+    WP4.1 General architecture (owner ???) :active, s4, 2026-11-30, 2026-12-13
 
-    section WP3 Product Vision & Scope
-    Scope and boundaries (All)                       :done, wp31, 2026-11-09, 2026-11-27
-    Features and functional requirements (All)       :done, wp32, 2026-11-09, 2026-11-28
-    User stories and expert feedback (All)           :done, wp33, 2026-11-09, 2026-11-27
-    Area-based stories and requirements (All)        :done, wp34, 2026-11-21, 2026-11-28
-    M3 Product Vision & Scope                        :milestone, done, m3, 2026-11-29, 0d
+    section Berfin
+    WP1 Introduction                       :done, b1, 2026-10-19, 2026-10-26
+    WP2.1 Dyslexia manifestations          :done, b2, 2026-10-26, 2026-11-14
+    WP3.3 System context diagram           :done, b3, 2026-11-21, 2026-11-27
+    WP3.6 Area A Oral reading              :done, b4, 2026-11-21, 2026-11-28
+    WP4.3 Traceability                     :active, b5, 2026-11-30, 2026-12-13
+    WP4.4 Oral reading subsystem           :active, b6, 2026-11-30, 2026-12-13
 
-    section WP4 Architecture & Design
-    General architecture (Fatmanur)                  :active, wp41, 2026-11-30, 2026-12-13
-    Structure chart (Sevval)                         :active, wp42, 2026-11-30, 2026-12-13
-    Traceability (Berfin, Fatmanur, Gulsen, Ilgin)   :active, wp43, 2026-11-30, 2026-12-13
-    Oral reading subsystem (Berfin)                  :active, wp44, 2026-11-30, 2026-12-13
-    Games subsystem (Fatmanur)                       :active, wp45, 2026-11-30, 2026-12-13
-    Daily practice subsystem (Gulsen)                :active, wp46, 2026-11-30, 2026-12-13
-    Analytics and content subsystem (Ilgin)          :active, wp47, 2026-11-30, 2026-12-13
-    ER diagram and entities (Sevval)                 :active, wp48, 2026-11-30, 2026-12-13
-    Project Plan wiki page (TBD)                     :active, wp49, 2026-12-07, 2026-12-13
-    M4 Project Plan and Architecture                 :milestone, m4, 2026-12-13, 0d
+    section Fatmanur
+    WP1 Introduction                       :done, f1, 2026-10-19, 2026-10-26
+    WP2.4 Technology review                :done, f2, 2026-10-26, 2026-11-14
+    WP2.6 Comparison table                 :done, f3, 2026-11-02, 2026-11-14
+    WP3.7 Area B Phonological awareness    :done, f4, 2026-11-21, 2026-11-28
+    WP3.11 Use case diagrams               :done, f5, 2026-11-21, 2026-11-27
+    WP4.3 Traceability                     :active, f6, 2026-11-30, 2026-12-13
+    WP4.5 Games subsystem                  :active, f7, 2026-11-30, 2026-12-13
 
+    section Gulsen
+    WP1 Introduction                       :done, g1, 2026-10-19, 2026-10-26
+    WP2.5 GraphoGame & Read Along          :done, g2, 2026-10-26, 2026-11-14
+    WP3.2 Vision & target users            :done, g3, 2026-11-21, 2026-11-29
+    WP3.4 Scope & constraints              :done, g4, 2026-11-21, 2026-11-29
+    WP3.5 System overview                  :done, g5, 2026-11-21, 2026-11-29
+    WP3.8 Area C Vocabulary & attention    :done, g6, 2026-11-21, 2026-11-28
+    WP4.3 Traceability                     :active, g7, 2026-11-30, 2026-12-13
+    WP4.6 Daily practice subsystem         :active, g8, 2026-11-30, 2026-12-13
+
+    section Ilgin
+    WP2.2 Intervention methods             :done, i1, 2026-10-26, 2026-11-14
+    WP3.3 System context description       :done, i2, 2026-11-21, 2026-11-27
+    WP3.9 Area D Daily flow                :done, i3, 2026-11-21, 2026-11-28
+    WP4.3 Traceability                     :active, i4, 2026-11-30, 2026-12-13
+    WP4.7 Analytics subsystem              :active, i5, 2026-11-30, 2026-12-13
+
+    section Sevval
+    WP1 Introduction                       :done, v1, 2026-10-19, 2026-10-26
+    WP2.3 Multisensory learning            :done, v2, 2026-10-26, 2026-11-14
+    WP3.10 Area E Analytics & panels       :done, v3, 2026-11-21, 2026-11-28
+    WP4.2 Structure chart                  :active, v4, 2026-11-30, 2026-12-13
+    WP4.8 ER diagram & entities            :active, v5, 2026-11-30, 2026-12-13
+    WP4.9 Project Plan wiki page           :active, v6, 2026-12-07, 2026-12-13
 ```
-
