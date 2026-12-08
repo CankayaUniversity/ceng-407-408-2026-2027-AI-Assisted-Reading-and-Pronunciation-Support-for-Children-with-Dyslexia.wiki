@@ -46,13 +46,13 @@
 | WP3.2 | 3.1.1–3.1.3 Problem statement, vision statement, target users and roles | #5 | 21.11.2026 | 29.11.2026 | @gulsenttasci | Sections 3.1.1–3.1.3 |
 | WP3.3 | 3.1.4 System context diagram and description | #5 | 21.11.2026 | 27.11.2026 | @BerfinTuran (diagram), @ilginakin (description) | Figure 1 and Section 3.1.4 |
 | WP3.4 | 3.2 Scope boundaries, assumptions and constraints | #6 | 21.11.2026 | 29.11.2026 | @gulsenttasci | Section 3.2 |
-| WP3.5 | 3.3.1 System overview and main features | #7 | 21.11.2026 | 29.11.2026 | TBD | Section 3.3.1 |
+| WP3.5 | 3.3.1 System overview and main features | #7 | 21.11.2026 | 29.11.2026 | @gulsenttasci | Section 3.3.1 |
 | WP3.6 | Area A: Oral reading and real-time feedback (FR, user stories, acceptance criteria) | #9 | 21.11.2026 | 28.11.2026 | @BerfinTuran | FR-A, US-A |
 | WP3.7 | Area B: Phonological and syllable awareness (FR, user stories, acceptance criteria) | #9 | 21.11.2026 | 28.11.2026 | @fatmanuryldz | FR-B, US-B |
 | WP3.8 | Area C: Vocabulary, comprehension, attention and memory (FR, user stories, acceptance criteria) | #9 | 21.11.2026 | 28.11.2026 | @gulsenttasci | FR-C, US-C |
 | WP3.9 | Area D: Daily flow, personalization and motivation (FR, user stories, acceptance criteria) | #9 | 21.11.2026 | 28.11.2026 | @ilginakin | FR-D, US-D |
 | WP3.10 | Area E: Progress analysis, parent/teacher panels and content management (FR, user stories, acceptance criteria) | #9 | 21.11.2026 | 28.11.2026 | @sevvalakkaya | FR-E, US-E |
-| WP3.11 | 3.3.3.1 Use case diagrams | #8 | 21.11.2026 | 27.11.2026 | @fatmanuryldz, @sevvalakkaya | Use case diagrams (Figures 2–4) |
+| WP3.11 | 3.3.3.1 Use case diagrams | #8 | 21.11.2026 | 27.11.2026 | @fatmanuryldz | Use case diagrams (Figures 2–4) |
 | WP3.12 | 3.3.4 Non-functional requirements | #7 | 21.11.2026 | 28.11.2026 | All members | NFR list |
 | **WP4** | **System Architecture & Design Decisions** | #10 | 30.11.2026 | 13.12.2026 | All members | System Architecture & Design chapter (M4) |
 | WP4.1 | 4.1.1 General system architecture | #10 | 30.11.2026 | 13.12.2026 | ??? | Architecture section |
