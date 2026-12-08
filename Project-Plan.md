@@ -47,9 +47,9 @@
 | WP3.3 | User stories & validation of user needs (expert feedback) | #8 | 09.11.2026 | 27.11.2026 | All members | User stories, expert feedback |
 | WP3.4 | Area-based user stories, acceptance criteria & requirements (5 areas) | #9 | 21.11.2026 | 28.11.2026 | All members (one area each) | US, AC, FR and NFR for each area |
 | **WP4** | **System Architecture & Design Decisions** | #10 | 30.11.2026 | 13.12.2026 | All members | System Architecture & Design chapter (M4) |
-| WP4.1 | 4.1.1 General system architecture | #10 | 30.11.2026 | 13.12.2026 | @fatmanuryldz | Architecture section |
+| WP4.1 | 4.1.1 General system architecture | #10 | 30.11.2026 | 13.12.2026 | ??? | Architecture section |
 | WP4.2 | 4.1.2 General system structure chart | #10 | 30.11.2026 | 13.12.2026 | @sevvalakkaya | Structure chart |
-| WP4.3 | 4.1.3 Requirements-to-module traceability | #10 | 30.11.2026 | 13.12.2026 | @BerfinTuran, @fatmanuryldz, @gulsenttasci, @ilginakin | Traceability table |
+| WP4.3 | 4.1.3 Requirements-to-module traceability | #10 | 30.11.2026 | 13.12.2026 | @fatmanuryldz, @BerfinTuran, @gulsenttasci, @ilginakin | Traceability table |
 | WP4.4 | 4.2.1 Oral reading & speech analysis subsystem | #10 | 30.11.2026 | 13.12.2026 | @BerfinTuran | Subsystem design |
 | WP4.5 | 4.2.2 Phonological & cognitive games subsystem | #10 | 30.11.2026 | 13.12.2026 | @fatmanuryldz | Subsystem design |
 | WP4.6 | 4.2.3 Daily practice & adaptive personalization subsystem | #10 | 30.11.2026 | 13.12.2026 | @gulsenttasci | Subsystem design |
