@@ -94,7 +94,7 @@ gantt
     WP3.12 Non-functional requirements     :done, s3, 2026-11-21, 2026-11-28
     WP4.1 General architecture (owner ???) :active, s4, 2026-11-30, 2026-12-13
 
-    section Berfin
+    section Berfin Turan
     WP1 Introduction                       :done, b1, 2026-10-19, 2026-10-26
     WP2.1 Dyslexia manifestations          :done, b2, 2026-10-26, 2026-11-14
     WP3.3 System context diagram           :done, b3, 2026-11-21, 2026-11-27
@@ -102,7 +102,7 @@ gantt
     WP4.3 Traceability                     :active, b5, 2026-11-30, 2026-12-13
     WP4.4 Oral reading subsystem           :active, b6, 2026-11-30, 2026-12-13
 
-    section Fatmanur
+    section Fatma Nur Yıldız
     WP1 Introduction                       :done, f1, 2026-10-19, 2026-10-26
     WP2.4 Technology review                :done, f2, 2026-10-26, 2026-11-14
     WP2.6 Comparison table                 :done, f3, 2026-11-02, 2026-11-14
@@ -111,7 +111,7 @@ gantt
     WP4.3 Traceability                     :active, f6, 2026-11-30, 2026-12-13
     WP4.5 Games subsystem                  :active, f7, 2026-11-30, 2026-12-13
 
-    section Gulsen
+    section Gulsen Tascı
     WP1 Introduction                       :done, g1, 2026-10-19, 2026-10-26
     WP2.5 GraphoGame & Read Along          :done, g2, 2026-10-26, 2026-11-14
     WP3.2 Vision & target users            :done, g3, 2026-11-21, 2026-11-29
@@ -121,14 +121,14 @@ gantt
     WP4.3 Traceability                     :active, g7, 2026-11-30, 2026-12-13
     WP4.6 Daily practice subsystem         :active, g8, 2026-11-30, 2026-12-13
 
-    section Ilgin
+    section Ilgin Akın
     WP2.2 Intervention methods             :done, i1, 2026-10-26, 2026-11-14
     WP3.3 System context description       :done, i2, 2026-11-21, 2026-11-27
     WP3.9 Area D Daily flow                :done, i3, 2026-11-21, 2026-11-28
     WP4.3 Traceability                     :active, i4, 2026-11-30, 2026-12-13
     WP4.7 Analytics subsystem              :active, i5, 2026-11-30, 2026-12-13
 
-    section Sevval
+    section Sevval Akkaya
     WP1 Introduction                       :done, v1, 2026-10-19, 2026-10-26
     WP2.3 Multisensory learning            :done, v2, 2026-10-26, 2026-11-14
     WP3.10 Area E Analytics & panels       :done, v3, 2026-11-21, 2026-11-28
