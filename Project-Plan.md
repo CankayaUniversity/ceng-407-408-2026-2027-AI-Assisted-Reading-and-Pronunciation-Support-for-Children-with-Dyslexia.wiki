@@ -45,7 +45,7 @@
 | WP3.1 | Expert consultation with dyslexia special-education institutions | #8 | 16.11.2026 | 21.11.2026 | All members | Expert feedback, meeting notes |
 | WP3.2 | 3.1.1–3.1.3 Problem statement, vision statement, target users and roles | #5 | 21.11.2026 | 29.11.2026 | @gulsenttasci | Sections 3.1.1–3.1.3 |
 | WP3.3 | 3.1.4 System context diagram and description | #5 | 21.11.2026 | 27.11.2026 | @BerfinTuran (diagram), @ilginakin (description) | Figure 1 and Section 3.1.4 |
-| WP3.4 | 3.2 Scope boundaries, assumptions and constraints | #6 | 21.11.2026 | 29.11.2026 | @gulsenttasci (revised by @sevvalakkaya) | Section 3.2 |
+| WP3.4 | 3.2 Scope boundaries, assumptions and constraints | #6 | 21.11.2026 | 29.11.2026 | @gulsenttasci | Section 3.2 |
 | WP3.5 | 3.3.1 System overview and main features | #7 | 21.11.2026 | 29.11.2026 | TBD | Section 3.3.1 |
 | WP3.6 | Area A: Oral reading and real-time feedback (FR, user stories, acceptance criteria) | #9 | 21.11.2026 | 28.11.2026 | @BerfinTuran | FR-A, US-A |
 | WP3.7 | Area B: Phonological and syllable awareness (FR, user stories, acceptance criteria) | #9 | 21.11.2026 | 28.11.2026 | @fatmanuryldz | FR-B, US-B |
