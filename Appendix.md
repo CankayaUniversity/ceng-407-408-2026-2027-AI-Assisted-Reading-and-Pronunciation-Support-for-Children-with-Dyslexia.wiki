@@ -1,0 +1,78 @@
+# APPENDIX A: Mandatory Project Report Supplement Form
+
+*Instructions: Every project team must complete this form and attach it as Appendix A to both the CENG 407 and CENG 408 project reports.*
+
+## 1. Basic Science, Mathematics, and Computer Engineering Foundations (PÇ2)
+
+> Explain which topics you learned in your basic science, mathematics, and computer engineering courses you used in carrying out the project, and for what purpose (course, topic, purpose).
+
+- **Software Engineering:** Applied Agile/Lean project planning, requirements engineering (Problem/Vision Statements, Scope Boundaries, User Stories, Use Cases, Acceptance Criteria, Functional and Non-Functional Requirements), four-layer system architecture design, Structure Chart modeling, and Git/GitHub version control and issue tracking.
+- **Object-Oriented Analysis & Design / Programming:** Applied modular decomposition and separation of concerns across four core subsystems (Oral Reading & Speech Analysis, Phonological & Cognitive Games, Daily Practice & Adaptive Personalization, and Analytics/Reporting & Content Management), defining clear controller–UI interactions (e.g., AnalyticsController, DashboardUI) and system workflows.
+- **Database Management Systems:** Designed the Preliminary Entity-Relationship (ER) Diagram and core relational data entities (such as ReadingSession, ReadingError, Reward, and ReadingNorm) to store child performance logs, error categories, and parent/teacher analytics.
+- **Game Design:** Applied game mechanics, player motivation, and progressive difficulty principles to design the ocean-themed learning progression (15m–150m depth map), non-punitive feedback loops, interactive phonological/attention/memory mini-games, and the separate *Aquarium / Fish Shop* reward system.
+
+## 2. Independent & Lifelong Learning — Newly Learned Tools and Techniques (PÇ4, PÇ11)
+
+> Explain the techniques, resources, and tools that were not previously learned in any course but learned and used for the project.
+
+- **Dyslexia Pedagogy & Multisensory Intervention Methods:** Independently studied academic literature on developmental dyslexia, Orton-Gillingham / VAK (Visual, Auditory, Kinesthetic, Tactile) multisensory learning, visual crowding reduction, and Turkish agglutinative reading challenges (letter reversals such as *b/d, p/b, m/n*, syllable/suffix omissions), supported by consultation with special education practitioners.
+- **Dyslexia-Friendly UI/UX & Accessibility Design:** Researched accessibility guidelines outside coursework to design low-clutter, calm, non-punitive interfaces with wide spacing, readable typography, no visible countdown timers, and separated reward screens to protect attention.
+- **Competitive & Assistive Technology Evaluation:** Independently tested and analyzed seven existing tools (Dystherapy, MDA Reader, Poppins Learning, MEB Digital Set, Microsoft Reading Coach, GraphoGame, and Google Read Along) to identify functional gaps in Turkish support, oral reading feedback, and transparent parent/teacher reporting.
+- **Software Modeling & Diagramming:** Independently learned and used Mermaid and other software modeling tools to create text-based system diagrams, including sequence diagrams, use case models, structure charts, and the preliminary ER schema.
+- **Interactive Demo Development:** Learned to build a working web prototype for the CENG 407 demo, using React, TypeScript, and Vite for the interface and Python with FastAPI for the backend. Learned to capture live microphone audio in the browser, convert Turkish speech to text (first with Whisper, then with Azure Speech), and compare the result with the target text word by word to detect misread and skipped words.
+
+## 3. Changes to Proposed Techniques, Resources, and Tools (PÇ4)
+
+> Explain whether there have been any changes to the techniques, resources, and tools specified in the project proposal document; if so, explain these changes along with the reasons for them.
+
+- **Demo Frontend (React/TypeScript/Vite instead of Flutter):** While **Flutter** was proposed for the main application (and remains an option for CENG 408), we built the CENG 407 interactive web demo using **React, TypeScript, and Vite** (with **Python/FastAPI** on the backend) for faster browser-based prototyping.
+- **Speech-to-Text (Whisper → Azure Speech):** We first tested **Whisper** as proposed, but its Turkish recognition performance was poor for our reading flow, so we switched to **Azure Speech** for the demo. Because Azure also showed noticeable latency, we plan to evaluate faster and more accurate alternatives in CENG 408.
+- **Manual Skip-Word Fallback:** Alongside microphone-based tracking, we added a manual **skip-word** option (US-A01) so reading sessions do not stall due to speech recognition delays or inaccuracies.
+
+## 4. Limitations of Techniques, Resources, and Tools (PÇ4)
+
+> What kinds of limitations did the techniques, resources, and tools you used in the project have? Please explain whether you took these limitations into account while developing the project.
+
+- **Cloud API Quotas, Latency & Internet Dependency (Azure Speech):** Azure Speech has strict free-tier token/credit limits (requiring an Azure for Students account or paid plan for extended use), requires a constant internet connection (offline STT is out of scope), and introduced noticeable latency during live reading. *How we accounted for it:* We kept demo test sessions short to stay within quota limits, added a manual **skip-word** fallback so delays do not block reading, and planned to evaluate faster alternatives in CENG 408.
+- **Speech Recognition Accuracy & Auto-Correction (Whisper / Azure):** Whisper showed poor Turkish recognition performance in our early tests, and general STT services are trained primarily on adult speech and tend to auto-correct mispronunciations (e.g., transcribing *bolap* as *dolap*), which can hide dyslexic errors. *How we accounted for it:* We switched from Whisper to Azure Speech for the CENG 407 demo, added word-by-word comparison with manual skip support, and designed non-punitive retry limits.
+- **Browser Microphone & Ambient Noise Sensitivity:** Capturing live audio through standard web browser microphones is affected by device quality and background noise. *How we accounted for it:* We avoided relying solely on voice tracking by allowing manual word progression so sessions remain usable in noisy environments.
+- **Limited Access to Real Child Audio Data:** Due to ethical and privacy (KVKK) constraints, we could not use real voice recordings from dyslexic children during CENG 407 development. *How we accounted for it:* We tested the prototype with team members' voices and simulated Turkish reading errors (misread and skipped words).
+
+## 5. Addressing Future Requirements (PÇ3)
+
+> Explain what you did to address requirements that may arise in the future for your project. (For example: What did you do to facilitate software maintenance for the project? How did you design the system you developed to handle future demand if usage increases significantly? Did you plan for extra capacity in the hardware design to accommodate additional demands?)
+
+- **Modular Four-Layer Architecture for Maintainability:** We separated the system into four distinct layers—Client UI, Application/Business Logic controllers (ReadingController, GameController, DailyPracticeController, AnalyticsController), External Cloud Speech/AI Services, and Database—organized across cohesive functional modules. This decoupling makes the codebase easier to maintain and allows us to add new activities or swap the speech recognition provider (e.g., replacing Azure Speech) in CENG 408 without modifying the rest of the system.
+- **Scalability & Extensible Content:** The client-server design and structured relational database schema (with separate user roles and normalized session/error tables) allow the system to scale as user count and activity logs grow. Additionally, supporting custom text/PDF uploads for teachers and AI-generated reinforcement content enables reading materials to expand continuously without developer intervention.
+- **No Custom Hardware Dependency:** Because Okuyanus is a software-only platform designed to run on standard consumer devices (computers, tablets, and smartphones), handling future demand requires no custom hardware manufacturing or physical capacity planning.
+- **Expert Consultation & Pedagogical Validation:** To ensure the platform continues to meet real educational needs, we planned ongoing consultation with special education experts and user testing with target age groups in CENG 408 to refine activity difficulty, feedback design, and BEP alignment.
+- **Legal & KVKK Compliance Planning:** Because the system handles children's voice inputs and learning data, we designed role-based access control (RBAC), avoided storing raw voice recordings, and planned further legal and **KVKK** compliance checks (including parental consent flows and data protection measures) before broader real-world deployment.
+
+## 6. Realistic Constraints and Conditions (PÇ3)
+
+> Taking into account the six types of constraints listed below, explain what realistic constraints were identified in the Project Proposal Form, what additional constraints arose during the project process, and what steps you took to overcome these constraints.
+>
+> - a. Economic Constraints and Cost: Specify constraints regarding unit cost, total cost, life-cycle cost, payback period (amortization period), and similar aspects (e.g., using open-source tools due to cost constraints, or hardware budget limitations).
+> - b. Environmental Issues and Sustainability: Describe requirements related to zero carbon emissions, energy efficiency, waste management and recycling, and the UN Sustainable Development Goals (e.g., low-energy hardware, recyclable casings, meeting one or more of the 17 UN goals).
+> - c. Manufacturability: Applicable if hardware is manufactured or procured; list constraints related to mass production, production time, and procurement (e.g., domestic market availability, procurement lead times).
+> - d. Health and Safety: Specify constraints ensuring the product does not harm the user, is easy to use, CE-certified, or compliant with ISO and similar health/safety standards (e.g., user-friendliness of a software interface).
+> - e. Ethical and Legal Dimensions: List restrictions regarding compliance with national/international standards (TS, ISO, IEC, IEEE, etc.), intellectual property and copyrights, and engineering ethics (e.g., KVKK compliance, avoiding patent infringement, no pirated software, not building harmful products for profit).
+> - f. Social and Political Dimensions: Specify how the system suits the cultural structure, habits, and socioeconomic status of users, as well as regulatory restrictions (e.g., public accessibility, domestic content rules, or hardware import restrictions).
+
+- **a. Economic Constraints and Cost:** Identified in the proposal due to cloud API and assistive tool costs; during CENG 407, we also hit Azure Speech free-tier token limits. We used open-source tools (React, TypeScript, Vite, FastAPI), kept testing within free quotas, and targeted standard consumer devices with no extra hardware cost.
+- **b. Environmental Issues and Sustainability:** Not a primary physical constraint, but aligns with **UN SDGs 4, 9, and 10** by delivering a paperless digital platform on users' existing devices without extra hardware waste.
+- **c. Manufacturability:** Not applicable, as the project is a software-only system with no physical hardware manufacturing or procurement.
+- **d. Health and Safety:** Identified in the proposal for dyslexic children (ages 8–13) prone to eye strain, visual crowding, and anxiety. We designed short 10–15 minute sessions, dyslexia-friendly fonts, wide spacing, calm colors, no countdown timers, gentle feedback, and separate reward screens.
+- **e. Ethical and Legal Dimensions:** Identified in the proposal for **KVKK** child data privacy and avoiding medical diagnosis; KVKK also prevented using real child audio during CENG 407 testing. We scoped the app strictly as a practice aid, avoided storing raw voice recordings, added guardian-managed access control, tested with simulated audio, and planned further KVKK review before deployment.
+- **f. Social and Political Dimensions:** Emerged during research due to the lack of Turkish-language dyslexia tools and unequal access to private support. We tailored activities to Turkish morphology/suffixes, aligned reporting with BEP and parent-teacher collaboration, and targeted everyday devices for broad accessibility.
+
+## 7. Individual Team Member Contributions (PÇ8)
+
+> Explain how each member of the project team contributed to the project (specify each member's name, role, completed tasks, and deliverables).
+
+- **Berfin Turan (Literature Coordinator, Area A & Core Demo Lead):** Contributed to the Introduction (Section 1), coordinated the Literature Review and authored Section 2.1, created the System Context Diagram (Figure 1), and authored Area A requirements (FR-A, US-A, Acceptance Criteria), the Oral Reading & Speech Analysis subsystem design (4.2.1), and the Four-Layer Architecture diagram (Figure 11). Built the initial CENG 407 web demo (main / demo-live-reading) and subsequent UI/home screen iterations (demo-v1, demo-v2), and merged/formatted the final report with Fatma Nur.
+- **Fatma Nur Yıldız (Project Proposer, Vision Coordinator, Area B & STT Integration):** Prepared the Project Proposal Form, contributed to the Introduction (Section 1), authored the Technology Review and Comparative Analysis (Sections 2.4.1–2.4.4), and coordinated the Product Vision & Scope chapter. Authored Area B requirements (FR-B, US-B), Use Case Diagrams (Figures 2–4), and the Phonological & Cognitive Games subsystem design (4.2.2); integrated Azure Speech-to-Text into the demo (demo-v4-speech-to-text-improvement), and merged/formatted the final report with Berfin.
+- **Şevval Akkaya (Project Planning, Area E, Database & Demo Activities):** Contributed to the Introduction (Section 1) and authored Section 2.3 (Multisensory Learning Approaches), Area E requirements (FR-E, US-E), the General System Structure Chart (4.1.2), and the Preliminary ER Diagram and Database Design (4.3). Updated the Project Proposal, created and maintained the GitHub Project Plan and Gantt Chart, and implemented the attention and word activities in the demo (demo-v3-activities).
+- **Gülşen Taşçı (Vision/Scope, Area C & UI/UX):** Contributed to the Introduction (Section 1), reviewed GraphoGame and Google Read Along (Sections 2.4.1.4, 2.4.3.2), and authored Product Vision, Scope Boundaries, and System Overview (Sections 3.1.1–3.1.3, 3.2, 3.3.1). Authored Area C requirements (FR-C, US-C) and the Daily Practice & Adaptive Personalization subsystem design (4.2.3), and contributed to UI/UX readability improvements.
+- **Ilgın Akın (Intervention Research, Area D & Analytics Design):** Authored Section 2.2 (Dyslexia Intervention Methods), the System Context description (3.1.4), Area D requirements (FR-D, US-D), and the Analytics, Reporting & Content Management subsystem design (4.2.4).
+- **Shared Team Contributions:** All five members participated in special education expert consultations, Non-Functional Requirements (3.3.4), Requirements-to-Module Traceability (4.1.3), report integration, and CENG 407 presentation preparation.
